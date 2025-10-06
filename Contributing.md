@@ -339,7 +339,7 @@ If you have ideas about how this could be implemented, please share them.
 
 ### Reporting Security Issues
 - **Private Disclosure**: Use GitHub Security Advisories
-- **Email**: security@visiongrade.com (if available)
+- **Email**: visiongrade.spas@gmail.com
 - **No Public Issues**: Don't create public issues for security vulnerabilities
 
 ## 📚 Documentation
